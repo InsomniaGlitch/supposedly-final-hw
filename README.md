@@ -1,1 +1,1 @@
-To run hw7: .\gradlew.bat runProj --console=plain
+To run project: .\gradlew.bat runProj --console=plain
