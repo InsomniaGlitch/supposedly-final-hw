@@ -1,0 +1,1 @@
+To run hw7: .\gradlew.bat runProj --console=plain
